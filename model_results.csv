@@ -1,0 +1,4 @@
+Model,Metric,Score
+Linear Regression,RMSE / R2,4138.52
+Logistic Regression,Accuracy / Precision / Recall,0.648
+K-Means,Silhouette Score,0.535
